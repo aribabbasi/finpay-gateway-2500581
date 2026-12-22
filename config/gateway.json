@@ -1,5 +1,6 @@
 {
-  "service": "finpay-gateway-241063",
+  "service": "finpay-gateway-2500581",
   "endpoint": "https://api.finpay.local/v1/pay",
-  "timeout": 60
+  "timeout": 60,
+  "auth_key": "mock_secret_123"
 }
