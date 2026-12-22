@@ -2,5 +2,6 @@
   "service": "finpay-gateway-2500581",
   "endpoint": "https://api.finpay.local/v1/pay",
   "timeout": 60,
-  "auth_key": "mock_secret_123"
+  "auth_key": "mock_secret_123",
+  "aws_secret_access_key": "AKIAIOSFODNN7EXAMPLE"
 }
