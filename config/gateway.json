@@ -1,5 +1,5 @@
 {
   "service": "finpay-gateway-241063",
   "endpoint": "https://api.finpay.local/v1/pay",
-  "timeout": 30
+  "timeout": 60
 }
